@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f0f14;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.magnetic-btn {
+    position: relative;
+    padding: 30px 80px;
+    font-size: 22px;
+    background: #4fc3f7;
+    color: #fff;
+    border: 3px solid;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.15s ease-out;
+}
